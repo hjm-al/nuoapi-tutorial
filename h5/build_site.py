@@ -800,7 +800,7 @@ def verification_meta() -> str:
     """搜索后台验证标签；未配置仓库变量时不输出空 meta。"""
     tags = []
     google = os.environ.get("GOOGLE_SITE_VERIFICATION", "").strip()
-    bing = os.environ.get("BING_SITE_VERIFICATION", "").strip()
+    bing = os.environ.get("BING_SITE_VERIFICATION", "").strip() or "54BDD42781DDD1CC957112425C25625C"
     baidu = os.environ.get("BAIDU_SITE_VERIFICATION", "").strip()
     if google:
         tags.append(

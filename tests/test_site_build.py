@@ -827,7 +827,7 @@ class TestSiteBuild(unittest.TestCase):
             for page in self.records
         ):
             self.assertNotIn("google-site-verification", text)
-            self.assertNotIn("msvalidate.01", text)
+            self.assertIn('<meta name="msvalidate.01" content="54BDD42781DDD1CC957112425C25625C">', text)
             self.assertNotIn("baidu-site-verification", text)
 
         with tempfile.TemporaryDirectory() as tmp:

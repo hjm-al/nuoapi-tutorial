@@ -131,6 +131,7 @@ TEMPLATE = """<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
+<meta name="msvalidate.01" content="54BDD42781DDD1CC957112425C25625C" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f5f6f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#171a18" media="(prefers-color-scheme: dark)">
